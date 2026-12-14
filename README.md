@@ -1,7 +1,5 @@
 # udp-socket
 
-Transferência de arquivos confiável sobre UDP com Sockets!
-
 Aplicação cliente-servidor para transferência de arquivos utilizando o protocolo UDP, com implementação de mecanismos básicos de controle e confiabilidade, simulando funcionalidades oferecidas nativamente pelo TCP
 
 ### Fluxo
