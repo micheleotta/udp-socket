@@ -26,7 +26,7 @@ Aplicação cliente-servidor para transferência de arquivos utilizando o protoc
     - **Cabeçalho customizado:** `seq | checksum | chunk (conteúdo)`
     - **Retransmissão seletiva:** reenvio de segmentos específicos caso o cliente solicite (devido a perdas ou erros)
 
-## Servidor (`cliente.py`)
+## Cliente (`cliente.py`)
 * **Inicialização:** deve ser executado **após** o servidor estar ativo
 * **Conexão:** usuário especifica o endereço IP e a porta do servidor UDP ao qual deseja se conectar
 * **Requisição:** cliente envia uma requisição de arquivo ao servidor `@IP_Servidor:Porta_Servidor/nome_do_arquivo.ext`
