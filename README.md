@@ -4,11 +4,11 @@ Transferência de arquivos confiável sobre UDP com Sockets!
 
 Aplicação cliente-servidor para transferência de arquivos utilizando o protocolo UDP, com implementação de mecanismos básicos de controle e confiabilidade, simulando funcionalidades oferecidas nativamente pelo TCP
 
-## Fluxo
+### Fluxo
 1. Inicialização do **servidor**
 2. Inicialização do **cliente**
 3. **Cliente** envia uma requisição de arquivo ao **servidor**
-4. **Servidor** verifica se o arquivo existe (em `/arquivos`) → se sim, envia primiero o número total de segmentos e, em seguida, os segmentos do arquivo especificado em datagramas UDP
+4. **Servidor** verifica se o arquivo existe (em `/arquivos`) → se sim, envia primeiro o número total de segmentos e, em seguida, os segmentos do arquivo especificado em datagramas UDP
 5. **Cliente** aguarda o recebimento de todos os segmentos, realizando a verificação de integridade
 6. **Cliente** salva e monta o arquivo localmente (`/recebidos`)
 
@@ -20,7 +20,7 @@ Aplicação cliente-servidor para transferência de arquivos utilizando o protoc
     - Interpreta as requisições recebidas → cliente requisita arquivos por `GET /nome_do_arquivo.ext`
 * **Processamento da Requisição:**
     - Verifica se o arquivo solicitado existe (`/arquivos`)
-    - Se não existir: envia uma mensagem de erro ao cliente
+    - Se não existir → envia uma mensagem de erro ao cliente
 * **Transmissão do Arquivo (se existir):**
     - **Segmentação:** divide o arquivo em múltiplos segmentos/pedaços para envio em datagramas UDP, por controle de janela com Selective Repeat
     - **Cabeçalho customizado:** `seq | checksum | chunk (conteúdo)`
